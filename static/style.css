@@ -2377,3 +2377,15 @@ html[data-theme="light"] .main-header::before { background: linear-gradient(180d
 .skeleton-list i:nth-child(2) { width: 82%; }
 .skeleton-list i:nth-child(3) { width: 64%; }
 .skeleton-list i:nth-child(4) { width: 74%; }
+/* owner role: gold crown pill with a moving shine, gold nick */
+.chat-badge.t-owner { position: relative; overflow: hidden; height: 21px; padding: 0 9px 0 5px; color: #2a1a04 !important; font-weight: 900; letter-spacing: .02em;
+    background: linear-gradient(110deg, #ffe7a0 0%, #f4bb45 38%, #fff5cf 50%, #f4bb45 62%, #d9891d 100%) !important; background-size: 240% 100% !important; border: 1px solid #ffd77a !important;
+    box-shadow: 0 0 0 1px rgba(255, 201, 77, .15), 0 0 14px rgba(255, 190, 60, .45); animation: owner-shine 3.8s linear infinite; }
+.chat-badge.t-owner .medal { width: 15px; height: 15px; filter: drop-shadow(0 1px 0 rgba(120, 70, 0, .35)); }
+.tn-owner { background: linear-gradient(100deg, #ffe7a0, #f4bb45 45%, #fff5cf 55%, #e39a26); background-size: 240% 100%; -webkit-background-clip: text; background-clip: text; color: transparent !important; -webkit-text-fill-color: transparent; animation: owner-shine 5s linear infinite; font-weight: 900 !important; }
+:root[data-theme="light"] .tn-owner { background-image: linear-gradient(100deg, #b5730b, #d9891d 45%, #f4bb45 55%, #9c5d06); }
+.chat-msg[data-tier="owner"] { background: linear-gradient(90deg, rgba(255, 190, 60, .07), transparent 55%); }
+.chat-av.letter[style*="#ffc94d"] { box-shadow: 0 0 0 2px #ffc94d, 0 0 14px rgba(255, 190, 60, .5); }
+.pf.t-owner { --pf-c: #ffc94d; --pf-glow: rgba(255, 190, 60, .6); }
+@keyframes owner-shine { to { background-position: -240% 0; } }
+@media (prefers-reduced-motion: reduce) { .chat-badge.t-owner, .tn-owner { animation: none; } }
